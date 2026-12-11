@@ -61,10 +61,10 @@
 
 
 #ifndef WIFI_SSID
-#define WIFI_SSID "TrainRoom"
+#define WIFI_SSID "YOUR-WIFI-SSID-HERE"
 #endif
 #ifndef WIFI_PASSWORD
-#define WIFI_PASSWORD "168dead861"
+#define WIFI_PASSWORD "YOUR-WIFI-PASSWORD-HERE"
 #endif
 
 #ifndef WIFI_AP_SSID

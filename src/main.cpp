@@ -399,7 +399,7 @@ void startAccessPointFallback() {
   const IPAddress apSubnet(255, 255, 255, 0);
   WiFi.softAPConfig(apAddress, apGateway, apSubnet);
 
-  String fallbackSsid = "rt-esp32c3-servo_AP";
+  String fallbackSsid = WIFI_AP_SSID;
   if (!WiFi.softAP(fallbackSsid.c_str(), nullptr, 1, false, 4)) {
     Serial.println("Wi-Fi AP start failed - retrying");
     WiFi.mode(WIFI_OFF);
